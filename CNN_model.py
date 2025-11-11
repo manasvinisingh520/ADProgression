@@ -4,6 +4,8 @@
 """
 A simple CNN model for 256x256 images with 8 channels
 and 6 output classes (multiclass classification).
+
+The model is used in train.py.
 """
 
 import os
