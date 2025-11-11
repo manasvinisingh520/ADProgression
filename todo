@@ -1,0 +1,4 @@
+1. We can collect data from train_balanced.py to justify the satuation of our F1 score for clasification model.
+2. How data agumentation (different techniques) can improve the F1 score for clasification model.
+3. Change all f1_score to sklearn.f1_score with micro, macro, weighted.
+4. Mention how slice predictions are combined to a number of predition per class over all slices which can be variable number for an MRI volume.
